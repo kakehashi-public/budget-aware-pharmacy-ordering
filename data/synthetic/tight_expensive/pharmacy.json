@@ -1,0 +1,20 @@
+{
+  "name": "tight_expensive",
+  "c_short": 1000.0,
+  "budget_ratio": 0.8,
+  "start": "2024-12-24",
+  "end": "2026-04-30",
+  "generator": {
+    "seed": 0,
+    "expensive_share": 0.03,
+    "expensive_patient_boost": 1.0,
+    "price_median": 25.0,
+    "price_sigma": 1.8,
+    "n_drugs": 150,
+    "n_patients": 600,
+    "mean_extra_drugs": 2.0,
+    "as_needed_share": 0.15,
+    "acute_per_day": 10.0,
+    "churn": 0.03
+  }
+}

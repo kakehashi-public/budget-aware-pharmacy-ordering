@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data and outputs (only the generated synthetic sample under data/synthetic/ is tracked)
+data/*
+!data/generate.py
+!data/synthetic/
+!data/README.md
+outputs/
+runs/
+*.pt
+*.ckpt
+
+# Credentials and local config
+.env
+.databrickscfg
+*.pem
+config.local.yaml
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Caches and results
+*.pkl
+results/
