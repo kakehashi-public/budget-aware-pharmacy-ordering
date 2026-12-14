@@ -132,7 +132,8 @@ pytest
   title     = {When Does Budget-Aware Training Help? Multi-Drug Pharmacy Ordering under Shared Budget Constraints},
   author    = {Minoda, Kazuma and Hosaka, Keisuke},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+  year      = {2027},
+  note      = {To appear}
 }
 ```
 
